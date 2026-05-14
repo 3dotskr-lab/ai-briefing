@@ -1,0 +1,137 @@
+/* ============================================================
+   DESIGN TOKENS — Article Reader
+   Override any of these at :root (or via [data-theme="..."])
+   to re-skin the whole page.
+   ============================================================ */
+
+:root {
+  /* —— Color: surface ——————————————————————————— */
+  --color-bg:            #FAFAF7;
+  --color-surface:       #FFFFFF;
+  --color-surface-alt:   #F3F2EC;
+  --color-surface-inset: #ECEAE1;
+
+  /* —— Color: text ————————————————————————————— */
+  --color-text:          #1A1A1A;
+  --color-text-muted:    #5C5C58;
+  --color-text-subtle:   #8A8A85;
+  --color-text-onAccent: #FFFFFF;
+
+  /* —— Color: line ————————————————————————————— */
+  --color-line:          #E5E3DA;
+  --color-line-strong:   #1A1A1A;
+
+  /* —— Color: accent ——————————————————————————— */
+  --color-accent:        oklch(0.55 0.14 35);   /* warm terracotta */
+  --color-accent-soft:   oklch(0.95 0.03 35);
+  --color-success:       oklch(0.6 0.13 150);
+
+  /* —— Typography ——————————————————————————————— */
+  --font-sans:    "Pretendard", "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+  --font-serif:   "Noto Serif KR", "Source Serif Pro", Georgia, serif;
+  --font-mono:    "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --font-display: var(--font-sans);
+  --font-body:    var(--font-sans);
+
+  --fs-eyebrow:  12px;
+  --fs-caption:  13px;
+  --fs-meta:     14px;
+  --fs-body:     17px;
+  --fs-lead:     19px;
+  --fs-h3:       22px;
+  --fs-h2:       28px;
+  --fs-h1:       38px;
+  --fs-display:  56px;
+
+  --lh-tight:    1.15;
+  --lh-snug:     1.35;
+  --lh-body:     1.75;
+
+  --tracking-tight:  -0.02em;
+  --tracking-normal: -0.005em;
+  --tracking-wide:    0.08em;
+
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semi:    600;
+  --fw-bold:    700;
+
+  /* —— Spacing scale ——————————————————————————— */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  24px;
+  --space-6:  32px;
+  --space-7:  48px;
+  --space-8:  64px;
+  --space-9:  96px;
+
+  /* —— Radius ——————————————————————————————————— */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* —— Shadow ——————————————————————————————————— */
+  --shadow-1: 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-2: 0 4px 16px rgba(0,0,0,0.06);
+  --shadow-3: 0 12px 32px rgba(0,0,0,0.08);
+
+  /* —— Layout ——————————————————————————————————— */
+  --content-width:   680px;
+  --wide-width:      960px;
+  --max-width:      1200px;
+}
+
+/* ===== Theme presets ===================================== */
+
+/* Mono — black & white editorial */
+[data-theme="mono"] {
+  --color-bg:            #FFFFFF;
+  --color-surface:       #FFFFFF;
+  --color-surface-alt:   #F4F4F4;
+  --color-surface-inset: #ECECEC;
+  --color-text:          #0A0A0A;
+  --color-text-muted:    #555555;
+  --color-text-subtle:   #909090;
+  --color-line:          #E5E5E5;
+  --color-line-strong:   #0A0A0A;
+  --color-accent:        #0A0A0A;
+  --color-accent-soft:   #F0F0F0;
+  --font-display:        var(--font-serif);
+}
+
+/* Dark — high-contrast reading */
+[data-theme="dark"] {
+  --color-bg:            #0E0F11;
+  --color-surface:       #16181B;
+  --color-surface-alt:   #1D2024;
+  --color-surface-inset: #24272C;
+  --color-text:          #ECECEC;
+  --color-text-muted:    #A4A6AA;
+  --color-text-subtle:   #74777C;
+  --color-line:          #2A2D32;
+  --color-line-strong:   #ECECEC;
+  --color-accent:        oklch(0.78 0.13 80);
+  --color-accent-soft:   oklch(0.3 0.05 80);
+  --shadow-1: 0 1px 2px rgba(0,0,0,0.4);
+  --shadow-2: 0 4px 16px rgba(0,0,0,0.5);
+  --shadow-3: 0 12px 32px rgba(0,0,0,0.55);
+}
+
+/* Indigo — cool, productized */
+[data-theme="indigo"] {
+  --color-bg:            #F7F8FB;
+  --color-surface:       #FFFFFF;
+  --color-surface-alt:   #EEF1F7;
+  --color-surface-inset: #E3E8F1;
+  --color-text:          #0F1428;
+  --color-text-muted:    #4A5170;
+  --color-text-subtle:   #828AA8;
+  --color-line:          #DEE2EC;
+  --color-accent:        oklch(0.5 0.14 270);
+  --color-accent-soft:   oklch(0.95 0.03 270);
+}
